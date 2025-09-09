@@ -1,0 +1,1 @@
+# odoo-installation-18
